@@ -1,9 +1,18 @@
-const APP=() => {
+import React from 'react'
+import Card from './components/card.jsx'
+const App = () => {
   return (
     <div>
-      <h1>Hello, World!</h1>
-    </div>
-  );
-};
+    <div className='parent'>
 
-export default APP;
+       <Card />
+      <Card />
+       <Card />
+        <Card />
+    </div>
+
+    </div>
+  )
+}
+
+export default App
