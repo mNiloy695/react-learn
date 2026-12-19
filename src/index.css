@@ -23,3 +23,62 @@
   border-radius: 50%;
   object-fit: cover;
 }
+.simple-card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  width: 300px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.topper img{
+  
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.topper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+.card-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 10px;
+}
+
+.card-title h4 {
+  margin: 0;
+}
+
+.card-title span {
+  line-height: 1.2;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.react {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.content img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+}
